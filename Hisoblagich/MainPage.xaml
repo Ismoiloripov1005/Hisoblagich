@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Hisoblagich.MainPage">
+
+    <ContentPage.Resources>
+        <Style x:Key="Raqam" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="#081b22"/>
+            <Setter Property="TextColor" Value="White"/>
+            <Setter Property="FontSize" Value="25"/>
+            <Setter Property="CornerRadius" Value="50"/>
+            <Setter Property="HeightRequest" Value="80"/>
+            <Setter Property="WidthRequest" Value="80"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+        </Style>
+        <Style x:Key="Amal" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="#79d9cb"/>
+            <Setter Property="TextColor" Value="Black"/>
+            <Setter Property="FontSize" Value="30"/>
+            <Setter Property="CornerRadius" Value="50"/>
+            <Setter Property="HeightRequest" Value="80"/>
+            <Setter Property="WidthRequest" Value="80"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+        </Style>
+    </ContentPage.Resources>
+    <Grid  RowDefinitions="*,auto,auto" Padding="10" BackgroundColor="Black">
+        <VerticalStackLayout  Margin="10,30,10,20" Spacing="5">
+            <Label x:Name="IfodaLabel" Text="1005" FontSize="36" TextColor="White"
+            HorizontalOptions="End"/>
+            <Label x:Name="NatijaLabel" Text="1105" FontSize="36" TextColor="#616161"
+HorizontalOptions="End"/>
+        </VerticalStackLayout>
+        <Grid ColumnDefinitions="auto,auto,auto,auto,*" Grid.Row="1">
+            <Button Text="&#xe8b5;" FontFamily="MaterialIcons"  FontSize="40" Background="Transparent" />
+            <Button Text="&#xe41c;"  FontFamily="MaterialIcons" FontSize="40" 
+Background="Transparent" Grid.Column="1"/>
+            <Button Text="&#xea5f;"  FontFamily="MaterialIcons" FontSize="40" 
+Background="Transparent" Grid.Column="2"/>
+            <Button Text="&#xea9a;"  FontFamily="MaterialIcons"  FontSize="40"
+                    Background="Transparent" Grid.Column="3"/>
+            <Button Text="&#xe14a;"  FontFamily="MaterialIcons" FontSize="40" 
+Background="Transparent" Grid.Column="4"/>
+        </Grid>
+        <Grid  Grid.Row="2" RowDefinitions="auto,auto,auto,auto,auto"
+              ColumnDefinitions="*,*,*,*">
+            <Button Text="C" Grid.Row="0" Grid.Column="0" Style="{StaticResource Raqam}"></Button>
+            <Button Text="()" Grid.Row="0" Grid.Column="1" Style="{StaticResource Raqam}"/>
+            <Button Text="%" Grid.Row="0" Grid.Column="2" Style="{StaticResource Raqam}"/>
+
+            <Button Text="7" Grid.Row="1" Grid.Column="0" Style="{StaticResource Raqam}"></Button>
+            <Button Text="8" Grid.Row="1" Grid.Column="1" Style="{StaticResource Raqam}"/>  
+            <Button Text="9" Grid.Row="1" Grid.Column="2" Style="{StaticResource Raqam}"/>
+
+            <Button Text="4" Grid.Row="2" Grid.Column="0" Style="{StaticResource Raqam}"></Button>
+            <Button Text="5" Grid.Row="2" Grid.Column="1" Style="{StaticResource Raqam}"/>
+            <Button Text="6" Grid.Row="2" Grid.Column="2" Style="{StaticResource Raqam}"/>
+
+            <Button Text="1" Grid.Row="3" Grid.Column="0" Style="{StaticResource Raqam}"></Button>
+            <Button Text="2" Grid.Row="3" Grid.Column="1" Style="{StaticResource Raqam}"/>
+            <Button Text="3" Grid.Row="3" Grid.Column="2" Style="{StaticResource Raqam}"/>
+
+            <Button Text="+/-" Grid.Row="4" Grid.Column="0" Style="{StaticResource Raqam}"></Button>
+            <Button Text="0" Grid.Row="4" Grid.Column="1" Style="{StaticResource Raqam}"/>
+            <Button Text="." Grid.Row="4" Grid.Column="2" Style="{StaticResource Raqam}"/>
+
+            <Button Text="÷" Grid.Row="0" Grid.Column="3" Style="{StaticResource Amal}"/>
+            <Button Text="*" Grid.Row="1" Grid.Column="3" Style="{StaticResource Amal}"/>
+            <Button Text="-" Grid.Row="2" Grid.Column="3" Style="{StaticResource Amal}"/>
+            <Button Text="+" Grid.Row="3" Grid.Column="3" Style="{StaticResource Amal}"/>
+            <Button Text="=" Grid.Row="4" Grid.Column="3" Style="{StaticResource Amal}"/>
+
+        </Grid>
+
+    </Grid>
+</ContentPage>
